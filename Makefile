@@ -11,7 +11,7 @@ lib/libHYPRE.a:
 		cp ../../configure.hypre-2.7.0b.fixed configure; \
 		mv utilities/mpistubs.c utilities/mpistubs.c.orig; \
 		cp ../../mpistubs.c.fixed utilities/mpistubs.c; \
-		./configure --without-fei \
+		./configure --without-fei --disable-fortran \
 			CC=${COMPILE.mpicc} CXX=${COMPILE.c}; \
 		make -j4 install
 	mkdir lib include
