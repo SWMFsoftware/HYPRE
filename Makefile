@@ -9,6 +9,8 @@ lib/libHYPRE.a:
 	cd hypre-2.7.0b/src; \
 		mv configure configure.orig; \
 		cp ../../configure.hypre-2.7.0b.fixed configure; \
+		mv utilities/mpistubs.h utilities/mpistubs.h.orig; \
+		cp ../../mpistubs.h.fixed utilities/mpistubs.h; \
 		./configure --without-fei \
 			CC=${COMPILE.mpicc} CXX=${COMPILE.c}; \
 		make -j4 install
